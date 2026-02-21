@@ -1,0 +1,76 @@
+
+
+.nav-title{
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+h1{
+    color: green;
+    
+    
+}
+h1 span{
+    color: red;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 100px;
+}
+nav ul li{
+    list-style: none;
+    margin-right: 50px;
+    font-weight: bold;
+
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(51, 170, 47);
+    ;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+
+}
+nav ul li button{
+   
+    background-color: rgb(47, 170, 94);
+    color: rgb(7, 8, 7);
+    border: none;
+    border-radius: 3px;
+}
+header{
+    background-image: url('..//2nd_project/bd.img.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    
+}
+
+banner-content{
+    font-size: 80px;
+    font-weight: 900    ;
+}
+body{
+    background-color: #faf9de;
+}
+
+
+video.video-bd{
+    width: 40px;
+    height: 10px;
+    
+}
+.footer{
+    background-color: rgb(255, 255, 255);
+    color: rgb(234, 238, 234);
+    text-align: center;
+    
+}
+.footer ul li{
+    color: #030202;
+}
